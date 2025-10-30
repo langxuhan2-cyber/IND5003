@@ -1,0 +1,11 @@
+工作流程是
+获取原始图片->使用模型对图片进行超分辨率->划分两个车道->对两个车道使用yolov8x进行识别
+
+原始图片保存在original data 文件夹
+超分辨率后的图片保存在optimised image文件夹
+把一个摄像头划分两个车道区域的图片保存在masked polygons文件夹
+其中，json文件保存了车道区域的信息，csv文件保存了针对不同时间潮汐车道变向的信息
+用yolo识别后的图片和数据文件保存在了outputs文件夹
+代码文件保存在了src文件夹。
+其他文件夹不用管（即test output和Vehicle Detection Image Dataset）
+下面的是测试图片和yolo模型文件
